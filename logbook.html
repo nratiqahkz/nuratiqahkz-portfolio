@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workshop II Log Book — Nur Atiqah Kamaruzzaman</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Poppins:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+
+:root{--iris:#C5B8FF;--blush:#F4C7E6;--glacier:#A9DDF4;--pearl:#F7F1E8;--ink:#25243B;--night:#14122A;--line:rgba(255,255,255,.14);--serif:'Playfair Display',Georgia,serif;--sans:'Poppins',system-ui,sans-serif;--mono:'JetBrains Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--pearl);color:var(--ink);overflow-x:hidden;line-height:1.6}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:2px solid var(--iris);outline-offset:3px}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.eyebrow{display:flex;gap:12px;align-items:center;opacity:.8;margin-bottom:14px}.eyebrow::before{content:'';width:34px;height:1px;background:currentColor}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:12px 26px;border-radius:99px;font-size:13px;border:1px solid #ffffff55;background:#ffffff1c;backdrop-filter:blur(12px);transition:.25s}
+.pill:hover{background:#fff;color:var(--ink);transform:translateY(-2px)}
+header{position:fixed;inset:0 0 auto 0;z-index:40;padding:18px 0;color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;font-size:13px}
+.logo b{font-family:var(--serif);font-size:24px;font-weight:500;letter-spacing:-.08em;border:1px solid #fff6;border-radius:12px;padding:2px 9px;background:#ffffff14;backdrop-filter:blur(10px)}
+nav{display:flex;gap:26px;font-size:13px;padding:10px 28px;border-radius:99px;background:#ffffff12;backdrop-filter:blur(14px);border:1px solid var(--line)}
+nav a{opacity:.75;transition:.2s;position:relative;white-space:nowrap}nav a:hover,nav a.on{opacity:1}
+nav a.on::after{content:'';position:absolute;left:30%;right:30%;bottom:-6px;height:1px;background:#fff}
+.lbhero{position:relative;color:#fff;padding:140px 0 70px;overflow:hidden;background:radial-gradient(ellipse at 75% 30%,#d8a9d6aa,transparent 55%),radial-gradient(ellipse at 20% 90%,#6c7bd8aa,transparent 55%),linear-gradient(160deg,#3a2f78,#6b5bb5 45%,#c79bd1 85%,#f2b8c6)}
+.lbhero .g2{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end}
+.lbhero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,6vw,5rem);line-height:1;letter-spacing:-.02em;margin:6px 0 18px}
+.lbhero h1 em{font-style:normal;color:var(--blush)}
+.lbhero p{font-weight:300;opacity:.9;max-width:520px;font-size:14px}
+.sec{padding:60px 0 100px}
+.modal{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:20px;background:#0d0b20cc;backdrop-filter:blur(14px);opacity:0;pointer-events:none;transition:.3s}
+.modal.show{opacity:1;pointer-events:auto}
+.mx{width:42px;height:42px;border-radius:50%;background:#ffffff1c;border:1px solid var(--line);color:#fff;z-index:2}.mx:hover{background:var(--iris);color:var(--ink)}
+#lb{z-index:70;flex-direction:column;gap:14px}#lb img{max-height:80vh;max-width:94vw;border-radius:16px;object-fit:contain}#lb p{color:#fff}#lb video{display:none;max-height:80vh;max-width:94vw;border-radius:16px;background:#000}
+footer{background:#c58fc8;color:#fff;text-align:center;padding:22px 0;font-size:10px}
+@media(max-width:900px){nav{display:none}.lbhero .g2{grid-template-columns:1fr}}
+
+/* ---- LOG BOOK (Workshop II) ---- */
+#logbook{background:linear-gradient(180deg,#ece6fb 0%,var(--pearl) 100%)}
+#logbook h2 em{color:#7c6bd6}
+.lb-top{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;margin-bottom:40px}
+.lb-top p{font-weight:300;font-size:14px;max-width:520px;margin-top:18px;color:#25243bcc}
+.lb-stat{background:var(--ink);color:var(--pearl);border-radius:24px;padding:24px 26px;display:grid;gap:14px}
+.lb-stat .row{display:flex;justify-content:space-between;align-items:baseline}
+.lb-stat .big{font-family:var(--serif);font-size:2.6rem;line-height:1}
+.lb-bar{height:8px;border-radius:99px;background:#ffffff1f;overflow:hidden}.lb-bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--iris),var(--blush),var(--glacier));transition:width 1s}
+.lb-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:10px;opacity:.8}
+.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:38px}
+.rules div{background:#fff;border:1px solid #25243b14;border-radius:18px;padding:16px 18px;font-size:12.5px;font-weight:300;color:#25243bcc}
+.rules b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:#7c6bd6;font-weight:400;margin-bottom:4px}
+.lb-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.lb-filters .lbl{font-size:10px;opacity:.55;min-width:74px}
+.lb-filters button{padding:8px 16px;border-radius:99px;border:1px solid #25243b33;font-size:12px;white-space:nowrap;transition:.2s}
+.lb-filters button:hover{border-color:var(--iris)}.lb-filters button.on{background:var(--ink);color:var(--pearl);border-color:var(--ink)}
+.lb-note{margin-top:26px;font-size:12px;opacity:.6;font-family:var(--mono);letter-spacing:.04em}
+
+/* ---- log book: neat grouped list ---- */
+.pr-group{margin-top:34px}
+.pr-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.pr-head h3{font-family:var(--serif);font-weight:500;font-size:1.5rem;white-space:nowrap}
+.pr-head .cnt{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#7c6bd6;border:1px solid #7c6bd655;border-radius:99px;padding:3px 10px;white-space:nowrap}
+.pr-head::after{content:"";flex:1;height:1px;background:#25243b1f;order:1}
+.pr-head .cnt{order:2}
+.pr-card{background:#fff;border:1px solid #25243b14;border-radius:20px;box-shadow:0 10px 34px #6b5bb51a;overflow:hidden}
+.lrow{display:grid;grid-template-columns:40px 1fr auto;gap:16px;align-items:start;padding:18px 24px;border-top:1px solid #25243b0f;transition:background .2s}
+.lrow:first-child{border-top:0}.lrow:hover{background:#f7f3fd}
+.lrow .no{font-family:var(--serif);font-size:1.4rem;line-height:1.2;color:#7c6bd6}
+.lrow .tl1{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px}
+.lrow .cat{color:#7c6bd6}.lrow .dt{opacity:.55}
+.lrow h4{font-family:var(--serif);font-weight:500;font-size:1.1rem;line-height:1.25;margin-bottom:4px}
+.lrow p{font-size:13px;font-weight:300;color:#25243bcc;max-width:70ch}
+.lrow .thumb{width:140px;aspect-ratio:16/10;object-fit:cover;border-radius:10px;margin-top:10px;cursor:zoom-in;border:1px solid #25243b14}
+.st{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px;border-radius:99px;white-space:nowrap}
+.st.done{background:#d9f3e4;color:#17683b}.st.prog{background:#fff0cf;color:#8a5a00}.st.plan{background:#e8e6f0;color:#555273}
+.lb-empty{text-align:center;font-size:13px;opacity:.6;padding:40px 0}
+@media(max-width:960px){.lb-top{grid-template-columns:1fr}.rules{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.rules{grid-template-columns:1fr}.lrow{grid-template-columns:30px 1fr;padding:16px 18px}.lrow .st{grid-column:2;justify-self:start}}
+
+.evgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px;max-width:560px}
+.evf{margin:0;border-radius:12px;overflow:hidden;background:#f1ecfb;border:1px solid #25243b14}
+.evf img{width:100%;aspect-ratio:4/3;object-fit:cover;cursor:zoom-in;transition:transform .4s}.evf:hover img{transform:scale(1.05)}
+.evf{overflow:hidden}.evf figcaption{padding:6px 10px;font-family:var(--mono);font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:#5a49b8;background:#fff}
+.evf figcaption:empty{display:none}
+
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="index.html" class="logo"><b>NA</b><span>Nur Atiqah Kamaruzzaman</span></a>
+<nav><a href="index.html">Home</a><a href="index.html#projects">Projects</a><a href="logbook.html" class="on">Log Book</a><a href="index.html#timeline">Experience</a><a href="index.html#contact">Contact</a></nav>
+<a class="pill" href="index.html#projects" style="padding:9px 22px;font-size:12px">← Back to Portfolio</a>
+</div></header>
+
+<section class="lbhero"><div class="wrap g2">
+<div>
+<div class="eyebrow mono">Workshop II · BITU 3923</div>
+<h1>Log <em>Book ✦</em></h1>
+<p>My individual online log book for the Workshop II short film <b>"SATU TICK"</b> with FRAMEFORM STUDIOS. Every piece of work — script, storyboard, AI generation, branding, merchandise, poster and thumbnail — is logged here and updated systematically for each progress report.</p>
+</div>
+<div class="lb-stat">
+<div class="row"><span class="mono">Overall progress</span><span class="big" id="lb-pct">0%</span></div>
+<div class="lb-bar"><i id="lb-fill"></i></div>
+<div class="lb-legend mono" id="lb-legend"></div>
+</div>
+</div></section>
+
+<main id="logbook" class="sec"><div class="wrap">
+<div class="rules">
+<div><b>01 · FORMAT</b>Individual online portfolio / log book for each group member.</div>
+<div><b>02 · LOG</b>All works recorded: AI generation, storyboard, script, t-shirt, thumbnail, poster.</div>
+<div><b>03 · UPDATE</b>Entries are dated and updated systematically as the project moves.</div>
+<div><b>04 · EVALUATION</b>Assessed individually and periodically at Progress Reports 1, 2 and 3.</div>
+</div>
+<div class="lb-filters" id="lb-cat"><span class="lbl mono">Category</span></div>
+<div id="lb-list"></div>
+<p class="lb-note">// Tip: edit the <code>logEntries</code> list in the script to add new works, change status, or add photo evidence.</p>
+<div style="margin-top:34px"><a class="pill" href="index.html#projects" style="color:var(--ink);border-color:#25243b44;background:#fff">← Back to Workshop 2 project</a></div>
+</div></main>
+<footer class="mono">© 2026 Nur Atiqah Kamaruzzaman · Code + Creativity = Better Experiences</footer>
+
+<div class="modal" id="lb"><button class="mx" id="lbx" style="position:absolute;top:20px;right:20px">✕</button><img id="lb-i" src="" alt=""><video id="lb-v" controls playsinline loop></video><p class="mono" id="lb-c"></p></div>
+
+<script>
+const $=s=>document.querySelector(s);
+/* ===== LOG BOOK DATA (Workshop II) =====
+   status: 'done' | 'prog' | 'plan'     pr: progress report 1, 2 or 3
+   imgs (optional): photo evidence, e.g. imgs:[{src:'images/log/storyboard1.jpg',cap:'Storyboard scene 3'},{src:'images/log/bts1.jpg',cap:'Behind the scenes'}]
+   Add a new object to this list whenever you finish a work item. */
+const logEntries=[
+{date:'Oct 2026',cat:'Concept',pr:1,status:'done',title:'Brainstorm & concept selection',desc:'Worked from the Rukun Negara brief (live action, green screen plus an extra technique). Explored several concepts and arrived at SATU TICK, themed on Kesopanan dan Kesusilaan.',img:''},
+{date:'Oct 2026',cat:'Script',pr:1,status:'done',title:'Storyline drafts v1 – v3',desc:'Built the story of Aina and the voice notes to her late Abah. v3 introduced the opening "Jam yang Berhenti" (watch stops at 11:42) and a mystery structure with a late reveal.',img:''},
+{date:'Oct 2026',cat:'Storyboard',pr:2,status:'done',title:'12-scene storyboard',desc:'Scene-by-scene storyboard (Scene 0 – 11, about 6 minutes) with Malay dialogue, shot lists and AI video prompts.',img:''},
+{date:'22 Oct 2026',cat:'Storyboard',pr:2,status:'done',title:'Supervisor feedback, round 1',desc:'Feedback: make it more cinematic and suspenseful, tighten long scenes, improve scene continuity and make the conflict with Aina stronger. Logged and applied to the next versions.',img:''},
+{date:'24 Oct 2026',cat:'Script',pr:2,status:'prog',title:'Script v4 → v6 production document',desc:'Reworked into a 7-scene, 6:00 version (Scenes 0 – 6) with a flashback, simplified cast and natural Malay dialogue, plus a full production-style document with shot lists.',img:''},
+{date:'21 Oct 2026',cat:'Branding',pr:2,status:'prog',title:'FRAMEFORM STUDIOS logo & video intro',desc:'Production-house identity: dark, cinematic, brushed-silver look with an FF monogram emblem. Planned a 10-second 3D ident and a short social cut.',img:''},
+{date:'Oct 2026',cat:'T-Shirt / Merch',pr:2,status:'prog',title:'Group merchandise designs',desc:'Mostly black clothing with silver and off-white graphics: signature tee, director tee with a large back graphic, hoodie, cap and woven label.',img:''},
+{date:'Nov 2026',cat:'AI Generation',pr:3,status:'prog',title:'AI video prompts per scene',desc:'Writing and testing AI prompts for selected shots, keeping AI-generated video within the 10% limit set by the brief.',img:''},
+{date:'Nov 2026',cat:'Production',pr:3,status:'plan',title:'Green screen + extra technique',desc:'Compulsory green screen sequence plus at least one extra technique (e.g. compositing or a creative transition) for the film.',img:''},
+{date:'Nov 2026',cat:'Poster',pr:3,status:'plan',title:'AI-generated A0 poster',desc:'Poster for SATU TICK generated with AI and refined in a design tool, sized for A0 print.',img:''},
+{date:'Nov 2026',cat:'Thumbnail',pr:3,status:'plan',title:'Film thumbnail design',desc:'Thumbnail / cover frame for the final film upload.',img:''}
+];
+const stLabel={done:'Done',prog:'In progress',plan:'Planned'};
+
+
+// log book
+(function(){
+const list=$('#lb-list'),catBox=$('#lb-cat');let fc="all";
+const imgsOf=e=>[...(e.imgs||[]),...(e.img?[e.img]:[])].map(x=>typeof x==='string'?{src:x,cap:''}:x);
+const cats=[...new Set(logEntries.map(e=>e.cat))];
+const mk=(val,label)=>{const b=document.createElement('button');b.textContent=label;if(val==="all")b.className='on';b.onclick=()=>{catBox.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));fc=val;render()};catBox.appendChild(b)};
+mk("all","All works");cats.forEach(c=>mk(c,c));
+function stats(){const t=logEntries.length,d=logEntries.filter(e=>e.status==='done').length,p=logEntries.filter(e=>e.status==='prog').length,pl=t-d-p;
+const pct=Math.round((d+p*.5)/t*100);$('#lb-pct').textContent=pct+'%';setTimeout(()=>$('#lb-fill').style.width=pct+'%',200);
+$('#lb-legend').innerHTML=`<span>● ${d} done</span><span>● ${p} in progress</span><span>● ${pl} planned</span><span>${t} entries</span>`}
+function render(){
+const all=logEntries.map((e,i)=>({...e,n:i+1}));let html="";
+[1,2,3].forEach(pr=>{const items=all.filter(e=>e.pr===pr&&(fc==="all"||e.cat===fc));if(!items.length)return;
+const done=items.filter(e=>e.status==='done').length;
+html+=`<div class="pr-group"><div class="pr-head"><h3>Progress Report ${pr}</h3><span class="cnt">${done}/${items.length} done</span></div><div class="pr-card">`+
+items.map(e=>`<article class="lrow"><span class="no">${String(e.n).padStart(2,"0")}</span><div><div class="tl1"><span class="cat">${e.cat}</span><span class="dt">· ${e.date}</span></div><h4>${e.title}</h4><p>${e.desc}</p>${(()=>{const m=imgsOf(e);return m.length?`<div class="evgrid">${m.map(x=>`<figure class="evf"><img src="${x.src}" alt="${(x.cap||e.title).replace(/"/g,"&quot;")}" loading="lazy" onerror="this.closest('figure').remove()"><figcaption>${x.cap||""}</figcaption></figure>`).join("")}</div>`:""})()}</div><span class="st ${e.status}">${stLabel[e.status]}</span></article>`).join("")+`</div></div>`});
+list.innerHTML=html||'<p class="lb-empty">No entries for this filter yet.</p>';
+list.querySelectorAll('.evf img').forEach(im=>im.onclick=()=>{$('#lb-v').style.display='none';$('#lb-v').pause();const li=$('#lb-i');li.style.display='block';li.src=im.src;$('#lb-c').textContent=im.alt;$('#lb').classList.add('show')})}
+stats();render()})();
+const closeLb=()=>{$('#lb').classList.remove('show');$('#lb-v').pause()};
+$('#lbx').onclick=closeLb;$('#lb').onclick=e=>{if(e.target.id==='lb')closeLb()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
+</script>
+</body>
+</html>
